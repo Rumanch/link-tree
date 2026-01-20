@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ruman Najam | Links</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* --- RESET & BASICS --- */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    body {
+      font-family: 'Outfit', sans-serif;
+      background-color: #0f172a;
+      /* Cool Dark Gradient Background */
+      background-image: radial-gradient(circle at 50% 0%, #1e293b 0%, #0f172a 70%);
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 60px 20px;
+    }
+
+    /* --- PROFILE SECTION --- */
+    .profile-container {
+      text-align: center;
+      margin-bottom: 40px;
+      animation: fadeIn 1s ease-out;
+    }
+
+    .profile-pic {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid rgba(255,255,255,0.1);
+      padding: 3px;
+      margin-bottom: 15px;
+      transition: transform 0.3s ease;
+    }
+
+    .profile-pic:hover { transform: scale(1.05) rotate(5deg); border-color: #0ea5e9; }
+
+    h1 { font-size: 22px; font-weight: 700; letter-spacing: 0.5px; margin-bottom: 5px; }
+    
+    .tagline {
+      font-size: 14px;
+      color: #94a3b8;
+      font-weight: 300;
+      background: rgba(255,255,255,0.05);
+      padding: 5px 12px;
+      border-radius: 20px;
+      display: inline-block;
+    }
+
+    /* --- LINKS SECTION --- */
+    .links-container {
+      width: 100%;
+      max-width: 480px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      animation: slideUp 0.8s ease-out;
+    }
+
+    .link-card {
+      position: relative;
+      background: rgba(255, 255, 255, 0.03);
+      backdrop-filter: blur(10px); /* Glass Effect */
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      padding: 16px 20px;
+      border-radius: 12px;
+      text-decoration: none;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: space-between; /* Icon left, arrow right */
+      transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+      overflow: hidden;
+    }
+
+    /* Content inside link */
+    .link-content { display: flex; align-items: center; gap: 15px; z-index: 2; }
+    .link-icon { font-size: 20px; width: 25px; text-align: center; }
+    .link-text { font-weight: 500; font-size: 15px; }
+    
+    /* Arrow Icon */
+    .arrow { opacity: 0.5; transition: transform 0.3s ease; font-size: 12px; }
+
+    /* Hover Effects */
+    .link-card:hover {
+      background: rgba(255, 255, 255, 0.1);
+      transform: translateY(-3px) scale(1.01);
+      border-color: rgba(255,255,255,0.2);
+      box-shadow: 0 10px 20px -10px rgba(0,0,0,0.5);
+    }
+    .link-card:hover .arrow { transform: translateX(5px); opacity: 1; }
+
+    /* Special Highlights */
+    .highlight { border: 1px solid rgba(14, 165, 233, 0.5); background: rgba(14, 165, 233, 0.1); }
+    .highlight:hover { background: rgba(14, 165, 233, 0.2); }
+
+    /* --- FOOTER --- */
+    footer {
+      margin-top: 50px;
+      font-size: 12px;
+      color: #64748b;
+      opacity: 0.7;
+    }
+
+    /* --- ANIMATIONS --- */
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes slideUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="profile-container">
+    <img src="My-Pic.png" alt="Ruman Najam" class="profile-pic">
+    <h1>Ruman Najam</h1>
+    <span class="tagline">Graphic Designer • Web Dev • DevOps</span>
+  </div>
+
+  <div class="links-container">
+    
+    <a href="https://wa.me/923350055593" class="link-card highlight" target="_blank">
+      <div class="link-content">
+        <i class="fa-brands fa-whatsapp link-icon" style="color: #25d366;"></i>
+        <span class="link-text">Chat on WhatsApp</span>
+      </div>
+      <i class="fa-solid fa-chevron-right arrow"></i>
+    </a>
+
+    <a href="https://rumanch.github.io/portfolio" class="link-card" target="_blank">
+      <div class="link-content">
+        <i class="fa-solid fa-laptop-code link-icon" style="color: #0ea5e9;"></i>
+        <span class="link-text">View My Portfolio</span>
+      </div>
+      <i class="fa-solid fa-chevron-right arrow"></i>
+    </a>
+
+    <a href="https://www.linkedin.com/in/ruman-chdry-522b942a4" class="link-card" target="_blank">
+      <div class="link-content">
+        <i class="fa-brands fa-linkedin-in link-icon"></i>
+        <span class="link-text">LinkedIn Profile</span>
+      </div>
+      <i class="fa-solid fa-chevron-right arrow"></i>
+    </a>
+
+    <a href="https://github.com/Rumanch" class="link-card" target="_blank">
+      <div class="link-content">
+        <i class="fa-brands fa-github link-icon"></i>
+        <span class="link-text">GitHub Repositories</span>
+      </div>
+      <i class="fa-solid fa-chevron-right arrow"></i>
+    </a>
+
+    <a href="https://www.instagram.com/rum1x20" class="link-card" target="_blank">
+      <div class="link-content">
+        <i class="fa-brands fa-instagram link-icon" style="color: #E1306C;"></i>
+        <span class="link-text">Instagram</span>
+      </div>
+      <i class="fa-solid fa-chevron-right arrow"></i>
+    </a>
+
+    <a href="mailto:chaudharyruman01@gmail.com" class="link-card" target="_blank">
+      <div class="link-content">
+        <i class="fa-solid fa-envelope link-icon"></i>
+        <span class="link-text">Send an Email</span>
+      </div>
+      <i class="fa-solid fa-chevron-right arrow"></i>
+    </a>
+
+  </div>
+
+  <footer>
+    <p>© 2026 Ruman Najam</p>
+  </footer>
+
+</body>
+</html>
